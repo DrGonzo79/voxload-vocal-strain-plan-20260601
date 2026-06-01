@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Voxload — Vocal Load Alerts</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav><strong>Voxload</strong><a href="docs/PRD.md">PRD</a><a href="docs/OFFICE_HOURS.md">Diagnostic</a><a href="docs/CEO_REVIEW.md">CEO Review</a></nav>
+    <div class="hero-grid">
+      <section>
+        <p class="eyebrow">Vocal load management for working voices</p>
+        <h1>Know when the voice is fraying before tomorrow's gig is at risk.</h1>
+        <p class="lead">Voxload turns a 90-second phone mic check into a personal strain score, readiness color, and recovery plan for singers, actors, and voice-over artists.</p>
+        <div class="actions"><a class="btn" href="#dashboard">View prototype</a><a class="btn ghost" href="research/notes.md">Research notes</a></div>
+      </section>
+      <section class="phone mock">
+        <div class="status yellow">YELLOW · 72/100 load</div>
+        <h2>Maya R.</h2><p>Broadway ensemble · double-show day</p>
+        <div class="ring">+40%<span>upper register load</span></div>
+        <ul><li>Warm-down: 12 min straw phonation</li><li>Tomorrow: avoid high belt in rehearsal</li><li>Retest: 9:00 AM</li></ul>
+      </section>
+    </div>
+  </header>
+  <main>
+    <section class="metrics">
+      <div><b>9/10</b><span>Opportunity</span></div><div><b>9/10</b><span>Problem</span></div><div><b>3/10</b><span>Execution difficulty</span></div><div><b>$1M–$10M</b><span>ARR potential</span></div>
+    </section>
+    <section id="dashboard" class="panel">
+      <div><p class="eyebrow">Sample dashboard</p><h2>Coach roster risk board</h2><p>Fake pilot data for six working performers. The coach sees who needs intervention without hearing raw audio.</p></div>
+      <table><thead><tr><th>Performer</th><th>Role</th><th>Load</th><th>Trend</th><th>Next action</th></tr></thead><tbody id="roster"></tbody></table>
+    </section>
+    <section class="grid3">
+      <article><h3>1. Capture</h3><p>Pre/post-session check: sustained vowel, glide, spoken passage. Phone mic first, AirPods optional.</p></article>
+      <article><h3>2. Compare</h3><p>Feature drift against personal baseline: pitch range stress, intensity, jitter/shimmer, recovery debt.</p></article>
+      <article><h3>3. Act</h3><p>Green/yellow/red readiness with warmups, cooldowns, range cautions, and coach-share reports.</p></article>
+    </section>
+    <section class="panel split">
+      <div><h2>Offer ladder</h2><ol><li>Free Vocal Health Guide</li><li>$99 Scanner Starter Kit</li><li>$20/mo Vocal Health Membership</li><li>$99–$299/mo Coach Roster</li><li>$1k–$10k/year school license</li></ol></div>
+      <div class="chart"><h2>14-day load trend</h2><div class="bars" id="bars"></div><p>Alert precision, ignored alerts, and next-morning symptoms are the metrics that matter.</p></div>
+    </section>
+    <section class="docs"><h2>Build-plan docs</h2><a href="docs/ARCHITECTURE.md">Architecture</a><a href="docs/ROADMAP.md">Roadmap</a><a href="docs/GTM.md">GTM</a><a href="docs/RISKS.md">Risks</a></section>
+  </main>
+  <footer>Public build-plan prototype. Not medical advice. Source idea summarized from Ideabrowser public page.</footer>
+  <script src="script.js"></script>
+</body>
+</html>
